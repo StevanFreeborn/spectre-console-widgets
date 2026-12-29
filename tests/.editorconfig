@@ -1,0 +1,10 @@
+[*.cs]
+
+# Test method names use underscores (Method_Scenario_Expected) per xUnit convention.
+dotnet_diagnostic.CA1707.severity = none
+
+# Test classes must be public for xUnit test discovery.
+dotnet_diagnostic.CA1515.severity = none
+
+# ConfigureAwait(false) is unnecessary in test methods.
+dotnet_diagnostic.CA2007.severity = none

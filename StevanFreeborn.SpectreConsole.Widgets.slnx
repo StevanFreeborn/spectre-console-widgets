@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StevanFreeborn.SpectreConsole.Widgets/StevanFreeborn.SpectreConsole.Widgets.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StevanFreeborn.SpectreConsole.Widgets.Tests/StevanFreeborn.SpectreConsole.Widgets.Tests.csproj" />
+  </Folder>
+</Solution>
